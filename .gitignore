@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Model files (large)
+models/*.pt
+models/*.pth
+models/*.onnx
+*.weights
+
+# Dataset (large files)
+data/images/
+data/labels/
+*.jpg
+*.jpeg
+*.png
+*.mp4
+*.avi
+
+# Results
+results/detections/
+results/metrics/*.json
+results/*.png
+results/*.jpg
+
+# Logs
+*.log
+runs/
+wandb/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# YOLO specific
+*.cache
+yolo_logs/
+
+# Temporary files
+*.tmp
+*.temp
+

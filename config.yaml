@@ -1,0 +1,43 @@
+# YOLO Dataset Configuration
+# Path to dataset root directory
+path: ./data
+
+# Train and validation image directories (relative to path)
+train: images/train
+val: images/val
+
+# Number of classes
+nc: 5
+
+# Class names
+names:
+  0: car
+  1: bus
+  2: truck
+  3: motorcycle
+  4: bicycle
+
+# Model configuration
+model: yolov8n.pt  # Options: yolov8n.pt, yolov8s.pt, yolov8m.pt, yolov8l.pt, yolov8x.pt
+
+# Training parameters
+epochs: 100
+batch_size: 16
+img_size: 640
+learning_rate: 0.01
+momentum: 0.937
+weight_decay: 0.0005
+
+# Data augmentation
+augment: true
+hsv_h: 0.015
+hsv_s: 0.7
+hsv_v: 0.4
+degrees: 0.0
+translate: 0.1
+scale: 0.5
+flipud: 0.0
+fliplr: 0.5
+mosaic: 1.0
+mixup: 0.0
+
